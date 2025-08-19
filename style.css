@@ -1,0 +1,680 @@
+body{
+    font-family: "Poppins", "Segoe UI", "Helvetica", sans-serif;
+}
+.navbar{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 20px 0 20px;
+    height: 50px;
+    width: 96%;
+    position: fixed;
+    top: 0;
+    background-color: white;
+}
+.nav-logo{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    height: 40px;
+    cursor: pointer;
+}
+.nav-logo img{
+    height: 40px;
+    width: 40px;
+    border-radius: 50%;
+}
+.nav-keys{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+.nav-keys a{
+    font-family: 'Poppins', sans-serif;
+    font-size: 16px;
+    font-weight: 550;
+    letter-spacing: 1px;
+    color: black;
+    text-decoration: none;
+
+}
+.nav-keys a:hover{
+    color: blue;
+    text-decoration: underline;
+}
+.hero-section{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    height: 100vh;
+    margin-top: 55px;
+    background-color: whitesmoke;
+    padding-left: 5px;
+}
+.hero-section .section{
+    width: 48%;
+    height: 350px;
+    margin-top: 50px;
+}
+
+.hero-section .section h1 p{
+    color: blue ;
+}
+.hero-section .section p{
+    margin-bottom: 80px;
+}
+.hero-section .section h4{
+    font-family:  Courier, monospace;
+}
+button{
+    height: 35px;
+    color: white;
+    margin-bottom: 20PX;
+    border-radius: 5px;
+    height: 38px;
+    font-size: 16px;
+    padding:5px;
+    margin-right: 5px;
+}
+.b1{
+    background-color: blue;
+    border: none;
+    width: 90px;
+}
+.b1 a{
+    text-decoration: none;
+    color: white;
+    
+}
+.b2{
+    background-color: white;
+    color: blue;
+    border: 2px solid;
+    width: 130px;
+}
+.b2 a{
+    color: blue;
+    text-decoration: none;
+}
+.dis{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.social-icon{
+    padding-left: 50px;
+}
+.social-icon a{
+    text-decoration: none;
+    margin-right: 15px;
+    font-size: 22px; 
+    color: rgb(50, 49, 49);
+}
+a:hover{
+    color: rgb(18, 18, 242);
+    text-decoration: underline;
+}
+.profile{
+    border: 2px solid ;
+    height: 350px;
+    width: 350px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: black;
+}
+.profile img{
+    border-radius: 50%;
+    height: 95%;
+    width: 95%;
+}
+ .about h1, .about p{
+    text-align: center;
+ }
+ .services{
+    height: 700px;
+    margin-top: 50px;
+    background-color: whitesmoke;
+    display: flex;
+    flex-direction: column;
+    bottom: 0;
+ }
+ .services-head{
+    text-align: center;
+    height: 100px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-top: 15px;
+    margin-bottom: 15px;
+ }
+ .services-head h1{
+    margin: 0;
+ }
+ .services-head p{
+    width: 44%;
+    text-align: center
+ }
+ .services-box{
+    padding-top: 50px;
+    height: 600px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+ }
+ .services-box .box{
+    height: 200px;
+    width: 26%;
+    padding-left: 10px;
+    background-color: white;
+ }
+ .services-box .box .box-logo{
+    border-radius: 50%;
+    height: 50px;
+    width: 50px;
+    margin-top: 13px;
+    margin-bottom: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: blue;
+    background-color: #EEEEEE;
+ }
+ .services-box .box h3, .services-box .box p{
+    margin: 0;
+ }
+ .services-box .box p{
+    margin-bottom: 5px;
+ }
+ .services-box .box a{
+    text-decoration: none;
+    color: blue;
+    font-weight: 600;
+}
+.about{
+    border: none;
+    min-height: 100vh;
+    margin-top: 50px;
+    background-color: whitesmoke;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+ }
+.about .section{
+     width: 48%;
+     display: flex;
+     flex-direction:column ;
+     align-items: center;
+     justify-content: center;
+    }
+.about .section h2{
+    text-align: left;
+    }
+.about .section .sec-head{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    height: 200px;
+}
+.about .section .sec-head p{
+    text-align: left;
+    margin: 0;
+    margin-bottom: 10px;
+}
+.about .section .sec-mid{
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+.about .section .sec-mid .about-box{
+    width: 40%;
+    height: 70px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+.about .section .sec-mid .about-box h3{
+    color: blue;
+    margin: 0;
+    margin-bottom: 5px;
+}
+.about .section .sec-mid .about-box p{
+    margin: 0;
+    font-size: 14px;
+}
+.about .section .btn{
+    width: 100%;
+    text-align: left;
+}
+.about .section .btn button{
+    background-color: blue;
+    border: none;
+    height: 40px;
+    width: 100px;
+    font-size: 12px;
+    font-weight: 600;
+    border-radius: 25px 0 25px 0;
+}
+.about .section .inner1{
+       border-radius: 50%;
+       height: 300px;
+       width: 300px;
+       display: flex;
+       align-items: center;
+       justify-content: center;
+       background-color: #9eb8ffd7;
+    }
+.about .section .inner2{
+       border-radius: 50%;
+       height: 250px;
+       width: 250px;
+       display: flex;
+       align-items: center;
+       justify-content: center;
+       background-color: #7ea0fdd7;
+    }
+.about .section .inner3{
+       border-radius: 50%;
+       height: 200px;
+       width: 200px;
+       display: flex;
+       align-items: center;
+       justify-content: center;
+       background-color: #628bfdd7;
+    }
+.about .section .inner4{
+       border-radius: 50%;
+       height: 150px;
+       width: 150px;
+       display: flex;
+       align-items: center;
+       justify-content: center;
+       background-color: #4a7afdd7;
+    }
+.about .section .inner5{
+       border-radius: 50%;
+       height: 100px;
+       width: 100px;
+       display: flex;
+       align-items: center;
+       justify-content: center;
+       background-color: #2d64fad3;
+    }
+.projects{
+    margin-top: 50px;
+    background-color: whitesmoke;
+    display: flex;
+    flex-direction: column;
+    bottom: 0;
+    text-align: center;
+    padding-top: 30px;
+}
+.projects .pro-head {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.projects .pro-head h1{
+    margin: 0;
+    text-align: center;
+}
+.projects .pro-head p{
+    margin: 0;  
+    margin-bottom: 50px;
+    text-align: center;
+    width: 43%;
+}
+.projects-box{
+    padding-top: 50px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+.projects-box .box{
+    height: 400px;
+    width: 90%;
+    padding-left: 10px;
+    display: flex ;
+    justify-content: space-evenly;
+    align-items: center;
+}
+.projects-box .box .project, .projects-box .box .description{
+    width: 43%;
+    height: 80%;
+    display: flex;
+    flex-direction: column;
+    align-items: left;
+    justify-content: center;
+    text-align: left;
+}
+.projects-box .box .project {
+    background-color: rgb(53, 54, 54);
+    color: white;
+    flex-direction: row;
+    align-items: center;
+}
+.projects-box .box .description h2{
+    text-align: center;
+}
+.projects-box .box .description ul{
+    display: flex;
+    justify-content: flex-start;
+    gap: 30px;
+}
+li{
+    list-style: none;
+}
+.projects-box .box .description a{
+    color: blue;
+    font-weight: bold;
+    font-size: large;
+    text-decoration: none;
+    
+}
+.contact {
+    margin-top: 50px;
+    min-height: 100vh;
+    background-color: whitesmoke;
+}
+.con-head {
+    display: flex;
+    flex-direction: column;
+    align-items: center;                                                                   ;
+}
+.con-head h1 {
+    margin: 0%;
+    text-align: center;
+}
+.con-head p {
+    margin: 0;  
+    margin-bottom: 50px;
+    text-align: center;
+    width: 43%;
+}
+.con-body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    padding-bottom: 50px;
+    height: 130vh;
+}
+.con-left{
+    border: 1px solid black;
+    height: 100%;
+    width: 40%;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    background-color: white;
+    border-radius: 6px;
+}
+.con-left form {
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+}
+.con-left form label {
+    color: blue;
+    font-weight: bold;
+    font-size: 1.2rem;
+}
+.con-left form input {
+    margin-bottom: 20px;
+    height: 40px;
+    border-radius: 8px;
+    border: 1px solid;
+}
+input {
+    padding: 10px;
+}
+.con-left form textarea {
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    padding: 15px;
+}
+.con-left form textarea::placeholder {
+    font-weight: 800px;
+}
+.con-left form button {
+    color: white;
+    background-color: blue;
+    margin-top: 20px;
+}
+.con-right{
+    height: 100%;
+    width: 40%;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    justify-content: space-between;
+}
+.con-info{
+    border: 2px solid red;
+    height: 50vh;
+}
+.con-del {
+    display: flex;
+    width: 80%;
+    padding-bottom: 10px;    
+}
+.con-del .logo {
+    border: 1px solid rgba(122, 118, 118, 0.888);
+    display: flex;
+    border-radius: 50%;
+    height: 50px;
+    width: 50px;
+    justify-content: center;
+    align-items: center;
+    font-size: 18px;
+    margin-right: 15px;
+    color: blue  ;
+    background-color: whitesmoke;
+
+}
+.con-del .detail p:nth-child(1) {
+    font-size: 16px;
+    font-weight: bold;
+}
+.con-del .detail {
+    display: flex;
+    flex-direction: column;
+    margin: 0%;
+    padding: 0%;
+}
+.con-del .detail p {
+    margin: 0%;
+    padding: 0%;
+}
+
+.con-sol-link {
+    border: 2px solid;
+    height: 30vh;
+}
+.con-sol-link .icon{
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+}
+.con-sol-link .icon .logo:nth-child(1) a{
+    color: black;
+}
+.con-sol-link .icon .logo:nth-child(2) a{
+    color: rgb(39, 78, 204);
+}
+.con-sol-link .icon .logo:nth-child(3) a{
+    color: black;
+}
+.con-sol-link .icon .logo:nth-child(4) a{
+    color: rgb(224, 65, 176);
+}
+.con-sol-link .icon .logo:nth-child(5) a{
+    color: blue;
+}
+.con-sol-link .icon .logo:nth-child(6) a{
+    color: red;
+}
+.con-sol-link .icon .logo{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 50px;
+    width: 50px;
+    font-size: 19px;
+    color: blue;
+    border: 1px solid grey;
+    border-radius: 50%;
+    background-color: whitesmoke;
+}
+.con-avalibility {
+    height: 25vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-left: 10px; 
+    
+}
+.con-avalibility .on-line {
+    width: 95%;
+}
+.con-avalibility .on-line .on-icon {
+    display: flex;
+    align-items: center;
+    font-weight: 500;
+    font-size: 15px;
+    color: black;
+}
+.con-avalibility .on-line .on-icon i{
+    color: rgb(59, 167, 59);
+    margin-right: 4px;
+}
+.con-avalibility .on-line .on-icon p{
+    padding: 0%;
+    margin: 0%;
+}
+.con-avalibility .on-line #detail{
+    color: rgb(65, 62, 62);
+    margin-bottom: 0;
+}
+
+
+.con-info, .con-sol-link, .con-avalibility{
+    border: 1px solid;
+    border-radius: 8px;
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    padding-bottom: 20px;
+}
+.skills-body {
+    margin-top:50px ;
+    min-height: 120vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: whitesmoke;
+    padding-bottom: 50px;
+}
+.skill-head {
+    text-align: center;
+    
+}
+.skills {
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 50px;
+    padding-top: 70px;
+}
+.skills .section {
+    border: 1px solid rgba(166, 156, 156, 0.715);
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    width: 40%;
+    background-color: white;
+    text-align: center;
+    padding: 15px;
+}
+.skills .section .til {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-left: 5px;
+}
+.skills .section .til label, .skills .section .til p, .skills .section input{
+    margin: 0;
+    padding: 0%;
+    font-weight: 500;
+}
+.blog-body{
+    /* border: 2px solid red; */
+    background-color: whitesmoke;
+    min-height: 100vh;
+    margin-top: 50px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.blog-head {
+    text-align: center;
+}
+.blog {
+    /* border: 2px solid black; */
+    padding: 15px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+.blog .card {
+    border: 1px solid rgb(96, 87, 87);
+    width: 30%;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 15px;
+    background-color: white;
+}
+.blog .card .card-header {
+    border:  1px solid rgb(126, 117, 117);
+    border-radius:25px;
+    align-self: flex-start;
+    margin: 0%;
+    padding: 0;
+    height: 28px;
+    padding-left: 6px;
+    padding-right: 6px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 12px;
+    background-color: blue;
+    color: white;
+}
+.card-footer {
+    width: 95%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-right: 15px;
+}
+.card-footer a{
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 500;
+    color: blue;
+}
