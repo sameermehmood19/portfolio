@@ -1,0 +1,252 @@
+body {
+    background-color: #121212;
+    color: #f5f5f5;
+}
+
+.navbar {
+    background-color: #121212;
+}
+
+.nav-keys a {
+    color: #f5f5f5;
+}
+
+.nav-keys a:hover {
+    color: #039DFC;
+}
+
+.hero-section {
+    background-color: #121212;
+}
+
+.hero-section .section h1 p {
+    color: #039DFC;
+}
+
+button {
+    color: #f5f5f5;
+}
+
+.b1 {
+    background-color: #039DFC;
+}
+
+.b1 a {
+    color: #f5f5f5;
+}
+
+.b2 {
+    background-color: #121212;
+    color: #039DFC;
+    border: 2px solid #039DFC;
+}
+
+.b2 a {
+    color: #039DFC;
+}
+
+.social-icon a {
+    color: #7b9a8a;
+}
+
+a:hover {
+    color: #039DFC;
+}
+
+.profile {
+    border: 2px solid #1e1e1e;
+    background-color: #1a1a1a;
+}
+
+.services {
+    background-color: #121212;
+}
+
+.services-box .box {
+    background-color: #1a1a1a;
+}
+
+.services-box .box .box-logo {
+    color: #039DFC;
+    background-color: #2a2a2a;
+}
+
+.services-box .box a {
+    color: #039DFC;
+}
+
+.about {
+    background-color: #121212;
+}
+
+.about .section .sec-mid .about-box h3 {
+    color: #039DFC;
+}
+
+.about .section .btn button {
+    background-color: #039DFC;
+}
+
+.about .section .inner1 {
+    background-color: #1e1e1e;
+}
+
+.about .section .inner2 {
+    background-color: #2a2a2a;
+}
+
+.about .section .inner3 {
+    background-color: #2f2f2f;
+}
+
+.about .section .inner4 {
+    background-color: #333333;
+}
+
+.about .section .inner5 {
+    background-color: #383838;
+}
+
+.projects {
+    background-color: #121212;
+}
+
+.projects-box .box .project {
+    background-color: #2a2a2a;
+    color: #f5f5f5;
+}
+
+.projects-box .box .description a {
+    color: #039DFC;
+}
+
+.contact {
+    background-color: #121212;
+}
+
+.con-left {
+    border: 1px solid #1e1e1e;
+    background-color: #1a1a1a;
+}
+
+.con-left form label {
+    color: #039DFC;
+}
+
+.con-left form input {
+    border: 1px solid #1e1e1e;
+    background-color: #2a2a2a;
+    color: #f5f5f5;
+}
+
+.con-left form textarea {
+    border: 1px solid #1e1e1e;
+    background-color: #2a2a2a;
+    color: #f5f5f5;
+}
+
+.con-left form textarea::placeholder {
+    color: #9c9c9c;
+}
+
+.con-left form button {
+    color: #f5f5f5;
+    background-color: #039DFC;
+}
+
+.con-info {
+    border: 1px solid #1e1e1e;
+    background-color: #1a1a1a;
+}
+
+.con-del .logo {
+    border: 1px solid #1e1e1e;
+    color: #039DFC;
+    background-color: #2a2a2a;
+}
+
+.con-sol-link {
+    border: 1px solid #1e1e1e;
+    background-color: #1a1a1a;
+}
+
+.con-sol-link .icon .logo:nth-child(1) a {
+    color: #f5f5f5;
+}
+
+.con-sol-link .icon .logo:nth-child(2) a {
+    color: #9c9c9c;
+}
+
+.con-sol-link .icon .logo:nth-child(3) a {
+    color: #f5f5f5;
+}
+
+.con-sol-link .icon .logo:nth-child(4) a {
+    color: #b0a0b5;
+}
+
+.con-sol-link .icon .logo:nth-child(5) a {
+    color: #9c9c9c;
+}
+
+.con-sol-link .icon .logo:nth-child(6) a {
+    color: #b39a9a;
+}
+
+.con-sol-link .icon .logo {
+    border: 1px solid #1e1e1e;
+    background-color: #2a2a2a;
+}
+
+.con-avalibility {
+    border: 1px solid #1e1e1e;
+    background-color: #1a1a1a;
+}
+
+.con-avalibility .on-line .on-icon {
+    color: #f5f5f5;
+}
+
+.con-avalibility .on-line .on-icon i {
+    color: #7b9a8a;
+}
+
+.con-avalibility .on-line #detail {
+    color: #9c9c9c;
+}
+
+.con-info,
+.con-sol-link,
+.con-avalibility {
+    border: 1px solid #1e1e1e;
+    background-color: #1a1a1a;
+}
+
+.skills-body {
+    background-color: #121212;
+}
+
+.skills .section {
+    border: 1px solid #1e1e1e;
+    background-color: #1a1a1a;
+}
+
+.blog-body {
+    background-color: #121212;
+}
+
+.blog .card {
+    border: 1px solid #1e1e1e;
+    background-color: #1a1a1a;
+}
+
+.blog .card .card-header {
+    border: 1px solid #1e1e1e;
+    background-color: #039DFC;
+    color: #f5f5f5;
+}
+
+.card-footer a {
+    color: #039DFC;
+}

@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
     <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="darkTheme.css" id="dark-css" disabled>
     <title>Document</title>
     <link rel="icon" href="Black Minimalist Professional Typography Monogram Initials Logo.png">
 </head>
@@ -21,6 +22,10 @@
             <a href="services.html">Services</a>
             <a href="blog.html">Blog</a>
             <a href="contact.html" style="color: blue;">Contacts</a>
+            <a href="#" id="theme-toggle">
+                <i id="moon" class="fa-regular fa-moon"></i>
+                <i id="sun" class="fa-regular fa-sun" style="display: none;"></i>
+            </a>
         </div>
     </div>
     <div class="contact">
@@ -31,7 +36,7 @@
         <div class="con-body">
             <div class="con-left">
                 <h2>Send a Message</h2>
-                <form action="https://formsubmit.co/sameertechsol@gmail.com" method="POST">
+                <form action="https://formsubmit.co/sameertechsol@gmail.com" target="_blank" method="POST">
                     
                     <label for="">Name</label>
                     <input type="text" placeholder="Your full name">
@@ -95,5 +100,6 @@
             </div>
         </div>
     </div>
+    <script src="script.js"></script>
 </body>
 </html>
