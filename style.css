@@ -739,6 +739,7 @@ input {
 }
 #check:checked ~ .menu{
     left: -10px;
+    /* left: -270px; */
 }
 
 .mobile-menu .menu .keys{
@@ -757,7 +758,6 @@ input {
     text-decoration: none;
     font-weight: 600;
     text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.459);
-    
 }
 
 a:hover{
