@@ -21,14 +21,6 @@ function lightTheme() {
     localStorage.setItem("theme", "light");
 }
 
-function toggleTheme() {
-    if(darkCSS.disabled){
-        lightTheme();
-    } else{
-        darkTheme();
-    }
-}
-
 document.addEventListener("DOMContentLoaded", () => {
     const theme = localStorage.getItem("theme");
 
