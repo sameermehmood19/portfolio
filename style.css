@@ -774,6 +774,16 @@ input{
     height: 10px;
     /* background-color: red; */
 }
+.con-sol-link, .con-avalibility, .con-info {
+    display: none;
+}
+.con-body{
+    display: flex;
+    justify-content: center;
+}
+.con-left {
+    width: 100%;
+}
 
 }
 /* Extra Large / 4K Screens (1920px and above) */
